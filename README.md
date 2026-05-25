@@ -61,6 +61,8 @@ Al someter al modelo validado a una ventana de predicción ciega (*Out-of-Sample
 * **MSE Out-Sample:** $27.8893$ $^\circ\text{C}^2$
 * **Error Promedio Diario (RMSE):** $\pm 5.28$ $^\circ\text{C}$
 
-El enfoque estocástico redujo el error de predicción frente al método clásico de Holt-Winters del TP1 (el cual registraba un RMSE de $\pm 6.33$ $^\circ\text{C}$), consolidando la superioridad predictiva de la metodología de Box-Jenkins.
-│   └── serie_temperaturas.csv   # Base de datos histórica utilizada
-└── README.md                    # El archivo que estás leyendo
+## 🚀 Tecnologías Utilizadas
+* **Lenguaje:** Python 3.x
+* **Librerías Core:** `statsmodels` (ARIMA, Filtro de Kalman, Ljung-Box), `scipy`, `scikit-learn` (Cálculo de MSE).
+* **Procesamiento de Datos:** `pandas`, `numpy`.
+* **Visualización Analítica:** `matplotlib`, `seaborn`.
